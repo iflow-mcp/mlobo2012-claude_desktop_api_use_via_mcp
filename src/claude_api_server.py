@@ -93,5 +93,9 @@ async def get_conversation_history(conversation_id: str = "default") -> str:
     except Exception as e:
         return f"Error retrieving conversation history: {str(e)}"
 
-if __name__ == "__main__":
+def main():
+    """Main entry point for the MCP server"""
     mcp.run()
+
+if __name__ == "__main__":
+    main()
